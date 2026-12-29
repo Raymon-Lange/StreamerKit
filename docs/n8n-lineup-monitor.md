@@ -1,5 +1,9 @@
 # n8n: Lineup Monitor & Auto-Replacement
 
+> **Superseded** by [`n8n-auto-lineup-swap.md`](n8n-auto-lineup-swap.md), which executes swaps
+> directly via `POST /api/my-roster/swap` (added after this doc was written) instead of only
+> notifying. Kept here for reference on the notify-and-approve pattern.
+
 ## Purpose
 
 Run on a schedule during game-day mornings to detect starting roster players who are
